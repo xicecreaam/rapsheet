@@ -121,7 +121,7 @@ export default function ReportChecker() {
       )}
       {result && (
         <>
-          <ul>{result.checks.map((c, i) => <li key={i} className={styles[c.level]}>{c.msg}</li>)}</ul>
+          <ul className={styles.message}>{result.checks.map((c, i) => <li key={i} className={styles[c.level]}>{c.msg}</li>)}</ul>
           <pre>{highlight(result.full)}</pre>
         </>
       )}
