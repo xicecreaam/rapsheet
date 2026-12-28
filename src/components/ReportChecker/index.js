@@ -99,24 +99,24 @@ export default function ReportChecker() {
         <span className={styles.hint}>or click to choose a <i>rapsheet-YYYYMMDD-hhmmss.log</i> file.</span>
       </label>
 
-      {error && <p className={styles.nope}>{error}</p>}
+      {error && <p className={styles.nope + ' ' + styles.message}>{error}</p>}
       {report && (
         <>
-          <p className={signature.ok ? styles.ok : styles.nope}>
+          <p className={signature.ok ? styles.ok + ' ' + styles.message : styles.nope}>
             {signature.ok
               ? 'Signature valid: written by RapSheet, not modified since.'
               : signature.reason}
           </p>
           <pre>{highlight(report.part1)}</pre>
 
-          <h3>Moderators</h3>
+          <h2 className={styles.modTitle}>Moderators</h2>
           <textarea className={styles.key} value={modKey} onChange={(e) => setModKey(e.target.value)} onDragOver={(e) => { if (e.dataTransfer.types.includes('Files')) e.preventDefault(); }} onDrop={(e) => { if (!e.dataTransfer.files.length) return; e.preventDefault(); readKeyFile(e.dataTransfer.files[0]); }} placeholder="Paste or drop the key file here..."/>
           <label className={styles.keyFile}>
             or choose the key file
             <input type="file" accept=".key" onChange={(e) => { readKeyFile(e.target.files[0]); e.target.value = ''; }} />
           </label>
           <button className={`button button--primary ${styles.decrypt}`} onClick={handleDecrypt}>Decrypt</button>
-          {modError && <p className={styles.nope}>{modError}</p>}
+          {modError && <p className={styles.nope + ' ' + styles.message}>{modError}</p>}
         </>
       )}
       {result && (

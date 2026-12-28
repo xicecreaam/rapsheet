@@ -1,4 +1,3 @@
-/* You can override the default Infima variables here. */
 :root {
   --ifm-color-primary: #d94d4c;
   --ifm-color-primary-dark: #d94d4c;
@@ -15,9 +14,8 @@
   --ifm-background-surface-color: #212122;
 }
 
-/* For readability concerns, you should choose a lighter palette in dark mode. */
 [data-theme='dark'] {
-  --ifm-color-primary: #d94c4c;
+  --ifm-color-primary: #db9f4f;
   --ifm-color-primary-dark: #d64040;
   --ifm-color-primary-darker: #d33737;
   --ifm-color-primary-darkest: #cc3232;
@@ -25,8 +23,8 @@
   --ifm-color-primary-lighter: #de6464;
   --ifm-color-primary-lightest: #e67373;
   --docusaurus-highlighted-code-line-bg: #0000004d;
-  --ifm-background-color: #181819;
-  --ifm-background-surface-color: #212122;
+  --ifm-background-color: #0f0c08;
+  --ifm-background-surface-color: #1e1914;
   --ifm-color-info-dark: #781818;
   --ifm-color-info-darker: #711111;
   --ifm-color-info-darkest: #640a0a;
@@ -42,6 +40,16 @@
   --ifm-color-gray-900: #171819;
   --ifm-color-gray-800: #2c2e30;
   --ifm-color-gray-700: #4e5155;
+  --ifm-color-emphasis-300: #5a401e;
+  --ifm-heading-color: #db9f4f;
+  --ifm-font-color-base: #d4b88f;
+  --ifm-footer-link-color: #d4b88f;
+  --ifm-footer-title-color :#d4b88f;
+  --ifm-link-hover-color: #f5c878;
+  --ifm-footer-link-hover-color: #f5c878;
+  --ifm-pre-background: rgba(30, 25, 20, 0.95);
+  --ifm-table-head-background: rgb(30 25 20 / 95%);
+  --ifm-table-stripe-background: transparent;
 }
 
   @media (min-width: 997px) {
@@ -93,23 +101,21 @@
 }
 
 .navbar__link {
-  color: white;
-  transition: color 0.3s;
+  color: #d4b88f;
 }
 
 .navbar__link:hover {
-  color: #d94d4c;
+  color: #f5c878;
 }
 
 .navbar__brand {
-  color: white;
-  transition: color 0.3s;
+  color: #d4b88f;
   margin-right: 0;
   padding-right: 0;
 }
 
 .navbar__brand:hover  {
-  color: #d94d4c;
+  color: #f5c878;
 }
 
 .theme-doc-sidebar-item-link,
@@ -124,7 +130,7 @@
 
 .menu__link--active,
 .menu__link--active:hover {
-  color: #d94d4c !important;
+  color: #f5c878 !important;
   text-decoration: none;
 }
 
@@ -133,15 +139,13 @@
 }
 
 .breadcrumbs__link--active {
-  color: #d94d4c !important;
+  color: #f5c878 !important;
 }
 
-/* Devient rouge uniquement au survol */
 .breadcrumbs__item:first-child a:hover svg path {
-  fill: #d94d4c;
+  fill: #f5c878;
 }
 
-/* Bordure rouge au survol */
 .pagination-nav__link {
   width: 100%;
   max-width: 804px;
@@ -151,17 +155,16 @@
 }
 
 .pagination-nav__link:hover {
-  border-color: #d94d4c;
+  border-color: #f5c878;
 }
 
-/* Titre rouge au hover */
 .pagination-nav__link:hover .pagination-nav__label {
-  color: #d94d4c !important;
+  color: #f5c878 !important;
 }
 
 .pagination-nav {
   display: flex !important;
-  justify-content: flex-end !important; /* <<< met la carte Next à droite */
+  justify-content: flex-end !important;
 }
 
 :root {
@@ -181,10 +184,12 @@
 }
 
 .footer--dark {
-  --ifm-footer-background-color: #303846;
+  --ifm-footer-background-color: #1e1914;
   --ifm-footer-color: var(--ifm-footer-link-color);
-  --ifm-footer-link-color: var(--ifm-color-secondary);
-  --ifm-footer-title-color: var(--ifm-color-white);
+  --ifm-footer-link-color: #d4b88f;
+  --ifm-footer-title-color: #db9f4f;
+  --ifm-footer-link-hover-color: #f5c878;
+  --ifm-link-hover-decoration: none;
 }
 
 .footer {
@@ -248,3 +253,101 @@
   z-index: -1;
   pointer-events: none;
 }
+
+@font-face {
+  font-family: 'RS Eurostile';
+  src: url('/fonts/Eurostile Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'RS Eurostile';
+  src: url('/fonts/Eurostile Oblique.otf') format('opentype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'RS Eurostile';
+  src: url('/fonts/Eurostile Demi.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'RS Eurostile';
+  src: url('/fonts/Eurostile Demi Oblique.otf') format('opentype');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'RS Eurostile';
+  src: url('/fonts/Eurostile Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'RS Eurostile';
+  src: url('/fonts/Eurostile Bold Oblique.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'RS Eurostile Extended';
+  src: url('/fonts/Eurostile Extended.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'RS Eurostile Extended';
+  src: url('/fonts/Eurostile Extended Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'RS Eurostile Condensed';
+  src: url('/fonts/Eurostile Condensed Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'RS Eurostile Condensed';
+  src: url('/fonts/Eurostile Condensed Bold.otf') format('opentype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+.eurostile { font-family: 'RS Eurostile', sans-serif; }
+.eurostile-extended { font-family: 'RS Eurostile Extended', sans-serif; }
+.eurostile-condensed { font-family: 'RS Eurostile Condensed', sans-serif; }
+
+main table {
+  font-family: 'RS Eurostile', sans-serif;
+  font-weight: 600;
+}
+
+main table th {
+  font-weight: 800;
+}
+
+main table code {
+  font-family: inherit;
+}
+

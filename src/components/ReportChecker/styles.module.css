@@ -7,15 +7,23 @@
   min-height: 170px;
   padding: 20px;
   text-align: center;
-  background: var(--ifm-background-surface-color);
-  border: 2px dashed var(--ifm-color-emphasis-300);
+  text-shadow: 2px 2px 1px rgba(0,0,0,0.3);
+  background: #5a401e;
+  border: 2px dashed #db9f4f;
+  color: #db9f4f;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+  box-shadow: 0 1.5px 3px 0 rgb(0 0 0 / 15%);
   border-radius: 12px;
   cursor: pointer;
+  font-family: 'RS Eurostile', sans-serif;
 }
 
 .drop:hover,
 .over {
-  border-color: var(--ifm-color-primary);
+  background: #db9f4f;
+  border-color: #5a401e;
+  color: #000;
+  box-shadow: 0 3px 6px 0 rgb(0 0 0 / 20%);
 }
 
 .drop input {
@@ -26,13 +34,13 @@
 }
 
 .title {
-  font-size: 1.5rem;
+  font-size: 2rem;
   font-weight: 700;
 }
 
 .hint {
-  color: var(--ifm-color-emphasis-600);
-  font-size: 0.9rem;
+  color: inherit;
+  font-size: 1rem;
 }
 
 .ok {
@@ -55,19 +63,45 @@
   color: #ff5a52; font-weight: 700;
 }
 
+.modTitle {
+  font-family: 'RS Eurostile Extended', sans-serif;
+  font-weight: 700;
+}
+
 .key {
   width: 100%;
   min-height: 76px;
   font-family: monospace;
   padding: 10px;
   border-radius: 8px;
+  margin-bottom: 8px;
+  background: #5a401e;
+  box-shadow: 0 1.5px 3px 0 rgb(0 0 0 / 15%);
+  border: 2px dashed #db9f4f;
+  color: #db9f4f;
+  resize: none;
+  outline: none;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.key:hover,
+.key:focus {
+  background: #db9f4f;
+  border-color: #000;
+  color: #000;
+}
+
+.key::placeholder {
+  color: inherit;
+  opacity: 0.6;
 }
 
 .keyFile {
+  font-family: 'RS Eurostile', sans-serif;
   display: block;
   margin-bottom: 16px;
-  font-size: 0.9rem;
-  color: var(--ifm-color-emphasis-600);
+  font-size: 1rem;
+  color: #d4b88f;
   cursor: pointer;
 }
 
@@ -83,5 +117,21 @@
 }
 
 .decrypt {
-  --ifm-button-color: #fff;
+  font-family: 'RS Eurostile', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  background: #5a401e;
+  color: #db9f4f;
+  text-shadow: 2px 2px 1px rgba(0,0,0,0.3);
+}
+
+.decrypt:hover {
+  background: #db9f4f;
+  border-color: #000;
+  color: #000;
+}
+
+.message {
+  font-family: 'RS Eurostile', sans-serif;
+  font-weight: 600;
 }
