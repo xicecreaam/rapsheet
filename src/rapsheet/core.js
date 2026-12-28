@@ -1,4 +1,4 @@
-// RapSheet Check - core: signature, decryption and checks of RapSheet reports (format RSE1)
+// RapSheet checker core : signature, decryption and checks of RapSheet reports (format RSE1)
 import { ed25519, x25519 } from '@noble/curves/ed25519.js';
 import { blake2b } from '@noble/hashes/blake2.js';
 import { sha256 } from '@noble/hashes/sha2.js';
@@ -162,7 +162,7 @@ export function shortName(label) {
   return label.split('\\').pop();
 }
 
-// All checks. ref: { hashes: [...], fingerprint, date }
+// All checks ref: { hashes: [...], fingerprint, date }
 export function analyze(rep, sigResult, full, ref) {
   const checks = [];
   const add = (level, msg) => checks.push({ level, msg });
