@@ -1,11 +1,11 @@
-// RapSheet hashes checker
+// RapSheet checker : datas
 // Reference : nfsmw-hashes.txt
 export const SIGNING_KEYS = [
   { version: '1.0', keyId: 'BA1958CE1F5DAEC4', pk: 'K69r9GGi4s7oGsXmoK/zmm7cJMV0zEss3GDrp5lLFQ8=', current: true },
 ];
 export const REFERENCE = {
-  date: '2026-12-28',
-  expectedFingerprint: '49F07BB852451CF5',
+  date: '29/12/2026',
+  expectedFingerprint: 'B462ECD4414A1269',
   items: [
     {"hash": "1f1ee0f553d574da3fc40df5bf28059a8200a9f66bef1f1be7838c0095c10e62", "label": "speed.exe", "group": "game 1.2"},
     {"hash": "f33060d6512e221e946efc3893b67930348d3899edd852685a728dd32a0916cc", "label": "GLOBAL\\gameplay.bin", "group": "game 1.2"},
@@ -28,7 +28,7 @@ export const REFERENCE = {
     {"hash": "655c2b890a73195dcaec6cddf88896b4059436e41d0a52754842af238ddf7554", "label": "GLOBAL\\PermanentMemoryFile.bin", "group": "game 1.2 and 1.3"},
     {"hash": "9e8807b66ef9aa41e632e93a38434a05ec454e16649f9da30f778975a3a9e669", "label": "dinput8.dll (Ultimate ASI Loader, 15/12/2021)", "group": "allowed scripts"},
     {"hash": "79a28b69b9330f24783033431f271c3780222e92bd093a77a207fa11059cbd69", "label": "scripts\\NFSMostWanted.WidescreenFix.asi (15/12/2021)", "group": "allowed scripts"},
-    {"hash": "4b7fd3f8708ab40818389dc097d79df484c671483ae9baac5c06eb13a30f9cd9", "label": "NFSMostWanted.PreventWindowsQuit.1_2.asi (07/11/2026)", "group": "allowed scripts"},
+    {"hash": "d3bf90dba911d9ae518b49085abffdaa1ae1b07d7fd1a25b444b383bf2b926ce", "label": "NFSMostWanted.PreventWindowsQuit.1_2.asi (07/11/2026)", "group": "allowed scripts"},
     {"hash": "75ea06646185e71c4cd763b492659fe86226129b7b6427d2ff4feab0228b69bb", "label": "Livesplit.NFSMW05.asl (24/02/2026)", "group": "allowed scripts"},
     {"hash": "1020c487997462c47da588efdd22cbb0a6cc7da79e5f63e05095165762ca5f5e", "label": "RapSheet.asi", "group": "RapSheet"},
     {"hash": "c6a597c4ff1d2f5ec24f901fd8494a14603793bc551c0c2a609fcd290a331c5b", "label": "server.dll (1.2)", "group": "game files loaded as modules"},
@@ -38,6 +38,6 @@ export const REFERENCE = {
     {"hash": "f0ea18fc55e220e0a520b9e947d44011bb4d3f87784a361615cc9a8a376f9c0f", "label": "LiveSplit.View.dll", "group": "LiveSplit"},
     {"hash": "3ab222eb7c7697af735a9b433dd8637dc3f459a6e5d790290d9a2b6f34b38845", "label": "<temp>\\~df394b.tmp (module loaded in the game)", "group": "SafeDisc 1.2"},
     {"hash": "1fff1a7ff7cbb454e9f8c09fa1162ad788a5fb9864a77cc9aed7e9b42931cefd", "label": "<temp>\\~de89e1.tmp (module loaded in the game)", "group": "SafeDisc 1.2"},
-    {"hash": "8fd45f48e548e65f3efb87b00798ddd70fc9c587d21566d905a2c664934aa665", "label": "~e5.0001 (debugger, contained in speed.exe)", "group": "SafeDisc 1.2"},
+    {"hash": "8fd45f48e548e65f3efb87b00798ddd70fc9c587d21566d905a2c664934aa665", "label": "~e5.0001 (program attached to the game, contained in speed.exe 1.2)", "group": "SafeDisc 1.2"},
   ],
 };
