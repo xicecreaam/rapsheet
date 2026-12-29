@@ -136,7 +136,7 @@ export function fields(t) {
 }
 
 export function configSection(t) {
-  const head = /^Configuration items \(code ([0-9A-F?]+)\)[^\n]*\n(?:of ([0-9-]+) \((\d+) hashes, fingerprint ([0-9A-F]+)\):)?/m.exec(t);
+  const head = /^Configuration items \(code ([0-9A-F?]+)\)[^\n]*\n(?:of ([0-9/-]+) \((\d+) hashes, fingerprint ([0-9A-F]+)\):)?/m.exec(t);
   const items = [];
   const re = /^(listed|NOT LISTED)\s+([0-9a-f]{64})  (.+)$/gm;
   let m;
