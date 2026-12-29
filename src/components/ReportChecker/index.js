@@ -96,7 +96,7 @@ export default function ReportChecker() {
           }}
         />
         <b className={styles.title}>Drop a RapSheet report here</b>
-        <span className={styles.hint}>or click to choose a <i>rapsheet-YYYYMMDD-hhmmss.log</i> file.</span>
+        <span className={styles.hint}>or click to choose a <i>rapsheet-DD-MM-YYYY-hh-mm-ss.log</i> file.</span>
       </label>
 
       {error && <p className={styles.nope + ' ' + styles.message}>{error}</p>}
